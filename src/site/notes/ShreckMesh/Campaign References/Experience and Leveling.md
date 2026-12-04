@@ -10,9 +10,9 @@
 
 | Sources                     | Points |
 | :-------------------------- | :----: |
-| Session XP (2 per session): |   38   |
+| Session XP (2 per session): |   40   |
 | Story/Quest Completion:     |   15   |
-| **Running Total**           | **52** |
+| **Running Total**           | **54** |
 ## Spending Experience
 
 Note: "New level" refers to the number of the level you'll be moving up to. For example, if you were moving from Level 1 of Obfuscate to Level 2, you would need to spend 2x5, or 10, experience points. 
